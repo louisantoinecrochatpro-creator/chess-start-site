@@ -16,5 +16,5 @@ exactement celui de ce dépôt.
 ## Crédits
 
 - Pièces « cburnett » de Colin M.L. Burnett, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-- Polices Inter, Fraunces et Karla, licence SIL Open Font
+- Polices Inter, Barlow et Karla, licence SIL Open Font
 - Animation 3D : [three.js](https://threejs.org), licence MIT
